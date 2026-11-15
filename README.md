@@ -6,7 +6,7 @@
 
 *Building full-stack systems with clear boundaries, reliable state, and explicit failure handling.*
 
-[LinkedIn](https://www.linkedin.com/in/aryan-kumar-mystify7777/) &nbsp;·&nbsp; [Resume](https://drive.google.com/file/d/1YvoyROrodbXUQilMZA5IWKWNBi_uHnp2/view?usp=sharing) &nbsp;·&nbsp; [Email](mailto:aryan.k.dev.mystify@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/aryan-kumar-mystify7777/) &nbsp;·&nbsp; [Resume](https://drive.google.com/file/d/1n7ZrKhjYKFjuswdN7AgwVDZn5uQ3lZPK/view?usp=sharing) &nbsp;·&nbsp; [Email](mailto:aryan.k.dev.mystify@gmail.com)
 
 </div>
 
